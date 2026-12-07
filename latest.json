@@ -1,53 +1,58 @@
 {
-  "updated": "2026-12-07 03:38 KST",
+  "updated": "2026-12-07 16:10 KST",
   "app": {
-    "code": 195,
-    "name": "1.195",
-    "url": "https://github.com/salja-304/charttunes/releases/download/r20261207-0338/ChartTunes.apk",
-    "sha256": "6ed34a51589ed3946920c50e8733c73f5a880e5d9bcbf2a9093e12391c2cfb9a",
-    "notes": "안정성 개선 · 업데이트 중 거래 잠금 · 숫자패드 입력 · 지표 선 · 채움 · 화살표 색 설정",
-    "minEa": "65.0",
-    "minRelay": "1.0.23"
+    "code": 197,
+    "name": "1.197",
+    "url": "https://github.com/salja-304/charttunes/releases/download/r20261207-1610/ChartTunes.apk",
+    "sha256": "9800f1ecd3fb4ba5e94516326628ca7b46cb9128f8e96e31b4aea92150c159ac",
+    "notes": "성능 개선",
+    "minEa": "65.1",
+    "minRelay": "1.0.24"
   },
   "eaapp": {
-    "version": "65.0",
-    "url": "https://github.com/salja-304/charttunes/releases/download/parts/EuiguHotkey.ex5",
-    "sha256": "28c960c5da1123f44de68cd904e1b7285eda4fa40f83f57eb913c6755c6421b2"
+    "version": "65.1",
+    "url": "https://github.com/salja-304/charttunes/releases/download/r20261207-1610/EuiguHotkey.ex5",
+    "sha256": "fd7f7098b5e0f35a6cd1ff62e0d98908122b970ac46ca0617834778aa237db97"
   },
   "vps": {
-    "version": "10c3fd3226",
+    "version": "91244bae9f",
     "files": [
       {
         "name": "bridge_relay.py",
-        "url": "https://github.com/salja-304/charttunes/releases/download/parts/bridge_relay.py",
+        "url": "https://github.com/salja-304/charttunes/releases/download/r20261207-1610/bridge_relay.py",
         "sha256": "a4032f67761a0442c524947805921f39c521d7e8cf9232b53b549ca7aeb981aa"
       },
       {
         "name": "bridgefwd.py",
-        "url": "https://github.com/salja-304/charttunes/releases/download/parts/bridgefwd.py",
+        "url": "https://github.com/salja-304/charttunes/releases/download/r20261207-1610/bridgefwd.py",
         "sha256": "2202a032dd2cc3cf719d7b45c2a6c67b663a8850b1b8444ab5c6d09f7083a7fd"
       },
       {
         "name": "fwdall.py",
-        "url": "https://github.com/salja-304/charttunes/releases/download/parts/fwdall.py",
+        "url": "https://github.com/salja-304/charttunes/releases/download/r20261207-1610/fwdall.py",
         "sha256": "57d8b223214c8e8bb0af60e9ec073aa8fe0f29c84713427c5c6c935e36bd0ef3"
       },
       {
-        "name": "EuiguRelay-1.0.23.exe",
-        "url": "https://github.com/salja-304/charttunes/releases/download/parts/EuiguRelay-1.0.23.exe",
-        "sha256": "4e5675df84cc7f80e2fcc23a8dcbd5860df00a0b4ee793d29e0de269d88a0cd8"
+        "name": "euigu-update.ps1",
+        "url": "https://github.com/salja-304/charttunes/releases/download/r20261207-1610/euigu-update.ps1",
+        "sha256": "aa47101b6dc81eca9bcb320a5c1349cb7e1bcae48745860dec20ea89fab3f23b"
+      },
+      {
+        "name": "EuiguRelay-1.0.24.exe",
+        "url": "https://github.com/salja-304/charttunes/releases/download/r20261207-1610/EuiguRelay-1.0.24.exe",
+        "sha256": "ada626b77157c4c43e87658e164a054b201d06b4974b5e45473671efa87ff6a4"
       }
     ]
   },
   "relay": {
-    "version": "1.0.23",
-    "url": "https://github.com/salja-304/charttunes/releases/download/parts/EuiguRelay-1.0.23.exe",
-    "sha256": "4e5675df84cc7f80e2fcc23a8dcbd5860df00a0b4ee793d29e0de269d88a0cd8",
-    "name": "EuiguRelay-1.0.23.exe"
+    "version": "1.0.24",
+    "url": "https://github.com/salja-304/charttunes/releases/download/r20261207-1610/EuiguRelay-1.0.24.exe",
+    "sha256": "ada626b77157c4c43e87658e164a054b201d06b4974b5e45473671efa87ff6a4",
+    "name": "EuiguRelay-1.0.24.exe"
   },
   "setup": {
-    "version": "1.3.20",
-    "url": "https://github.com/salja-304/charttunes/releases/download/r20261207-0338/EuiguSetup.exe",
-    "sha256": "fe2ff81317d330286bde58333dd1e04ee2ce55eab233f7fe71e405e3bf5abe4d"
+    "version": "1.3.21",
+    "url": "https://github.com/salja-304/charttunes/releases/download/r20261207-1610/EuiguSetup.exe",
+    "sha256": "a99ca986e2c58df0e5a516857dae9e2b6dd152adf8fc0df4d57fc14968e1f428"
   }
 }
