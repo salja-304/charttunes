@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09 00:22 KST",
+  "updated": "2026-12-09 01:52 KST",
   "app": {
-    "code": 294,
-    "name": "1.294",
-    "url": "https://github.com/salja-304/charttunes/releases/download/r20261209-0022/ChartTunes.apk",
-    "sha256": "7b70234ccd30d6f6f1e9b2dcc56ae2de30731901e9e77001c33c721f29b1fd77",
-    "notes": "성능 개선",
+    "code": 296,
+    "name": "1.296",
+    "url": "https://github.com/salja-304/charttunes/releases/download/r20261209-0152/ChartTunes.apk",
+    "sha256": "127609ff9a730193289ef497601cca9362f5990e93bf27f6a75347b89df28aea",
+    "notes": "화면 나누기 · 지표 설정 화면 개선",
     "minEa": "65.4",
     "minRelay": "1.0.26"
   },
