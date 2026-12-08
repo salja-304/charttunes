@@ -3,7 +3,7 @@
   "app": {
     "code": 294,
     "name": "1.294",
-    "url": "https://github.com/salja-304/charttunes/releases/download/r20261209-0009/ChartTunes.apk",
+    "url": "https://github.com/salja-304/charttunes/releases/download/r20261209-0022/ChartTunes.apk",
     "sha256": "7b70234ccd30d6f6f1e9b2dcc56ae2de30731901e9e77001c33c721f29b1fd77",
     "notes": "성능 개선",
     "minEa": "65.4",
@@ -11,7 +11,7 @@
   },
   "eaapp": {
     "version": "65.6",
-    "url": "https://github.com/salja-304/charttunes/releases/download/r20261209-0022/EuiguHotkey.ex5",
+    "url": "https://github.com/salja-304/charttunes/releases/download/parts/EuiguHotkey.ex5",
     "sha256": "3704c20a54367dd97843935e69b3864e36b4f510fb5d92b0edc6a3c24992efb3"
   },
   "vps": {
@@ -52,7 +52,7 @@
   },
   "setup": {
     "version": "1.3.21",
-    "url": "https://github.com/salja-304/charttunes/releases/download/r20261209-0009/EuiguSetup.exe",
+    "url": "https://github.com/salja-304/charttunes/releases/download/r20261209-0022/EuiguSetup.exe",
     "sha256": "a99ca986e2c58df0e5a516857dae9e2b6dd152adf8fc0df4d57fc14968e1f428"
   }
 }
