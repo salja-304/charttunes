@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 21:52 KST",
+  "updated": "2026-12-09 00:09 KST",
   "app": {
     "code": 294,
     "name": "1.294",
@@ -10,9 +10,9 @@
     "minRelay": "1.0.26"
   },
   "eaapp": {
-    "version": "65.4",
-    "url": "https://github.com/salja-304/charttunes/releases/download/parts/EuiguHotkey.ex5",
-    "sha256": "edf7c2cfd8a52c5c778406a9b2cb834ce01ac5c9d189ee7ef5ca51d801a64732"
+    "version": "65.5",
+    "url": "https://github.com/salja-304/charttunes/releases/download/r20261209-0009/EuiguHotkey.ex5",
+    "sha256": "b40b01cf1eca9f403a96d839656a8d9d1ceaa114b2f7055662bf934a038eb13e"
   },
   "vps": {
     "version": "32ed15dffb",
