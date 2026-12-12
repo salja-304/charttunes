@@ -9,11 +9,6 @@
     "minEa": "65.4",
     "minRelay": "1.0.26"
   },
-  "eaapp": {
-    "version": "65.6",
-    "url": "https://github.com/salja-304/charttunes/releases/download/parts/EuiguHotkey.ex5",
-    "sha256": "3704c20a54367dd97843935e69b3864e36b4f510fb5d92b0edc6a3c24992efb3"
-  },
   "vps": {
     "version": "32ed15dffb",
     "files": [
